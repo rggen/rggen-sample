@@ -183,7 +183,7 @@ module uart_csr #(
         .i_value            (i_rbr),
         .i_mask             ({8{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -252,7 +252,7 @@ module uart_csr #(
         .i_value            ({8{1'b0}}),
         .i_mask             ({8{1'b1}}),
         .o_value            (o_thr),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -320,7 +320,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_ier_erbfi),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_etbei
@@ -348,7 +348,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_ier_etbei),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_elsi
@@ -376,7 +376,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_ier_elsi),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_edssi
@@ -404,7 +404,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_ier_edssi),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -468,7 +468,7 @@ module uart_csr #(
         .i_value            (i_iir_intpend),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_intid2
@@ -496,7 +496,7 @@ module uart_csr #(
         .i_value            (i_iir_intid2),
         .i_mask             ({3{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -561,7 +561,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_fcr_fifoen),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_rcvr_fifo_reset
@@ -626,7 +626,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_fcr_dma_mode_select),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_rcvr_fifo_trigger_level
@@ -655,7 +655,7 @@ module uart_csr #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_fcr_rcvr_fifo_trigger_level),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -719,7 +719,7 @@ module uart_csr #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_lcr_wls),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_stb
@@ -747,7 +747,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_stb),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_pen
@@ -775,7 +775,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_pen),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_eps
@@ -803,7 +803,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_eps),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_stick_parity
@@ -831,7 +831,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_stick_parity),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_set_break
@@ -859,7 +859,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_set_break),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_dlab
@@ -887,7 +887,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_lcr_dlab),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -951,7 +951,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_mrc_dtr),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_rts
@@ -979,7 +979,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_mrc_rts),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_out1
@@ -1007,7 +1007,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_mrc_out1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_out2
@@ -1035,7 +1035,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_mrc_out2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_loop_back
@@ -1063,7 +1063,7 @@ module uart_csr #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_mrc_loop_back),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1127,7 +1127,7 @@ module uart_csr #(
         .i_value            (i_lsr_dr),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_oe
@@ -1155,7 +1155,7 @@ module uart_csr #(
         .i_value            (i_lsr_oe),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_pe
@@ -1183,7 +1183,7 @@ module uart_csr #(
         .i_value            (i_lsr_pe),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_fe
@@ -1211,7 +1211,7 @@ module uart_csr #(
         .i_value            (i_lsr_fe),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bi
@@ -1239,7 +1239,7 @@ module uart_csr #(
         .i_value            (i_lsr_bi),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_thre
@@ -1267,7 +1267,7 @@ module uart_csr #(
         .i_value            (i_lsr_thre),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_temt
@@ -1295,7 +1295,7 @@ module uart_csr #(
         .i_value            (i_lsr_temt),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_error_in_rcvr_fifo
@@ -1323,7 +1323,7 @@ module uart_csr #(
         .i_value            (i_lsr_error_in_rcvr_fifo),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1387,7 +1387,7 @@ module uart_csr #(
         .i_value            (i_msr_dcts),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_ddsr
@@ -1415,7 +1415,7 @@ module uart_csr #(
         .i_value            (i_msr_ddsr),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_teri
@@ -1443,7 +1443,7 @@ module uart_csr #(
         .i_value            (i_msr_teri),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_ddcd
@@ -1471,7 +1471,7 @@ module uart_csr #(
         .i_value            (i_msr_ddcd),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_cts
@@ -1499,7 +1499,7 @@ module uart_csr #(
         .i_value            (i_msr_cts),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_dsr
@@ -1527,7 +1527,7 @@ module uart_csr #(
         .i_value            (i_msr_dsr),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_ri
@@ -1555,7 +1555,7 @@ module uart_csr #(
         .i_value            (i_msr_ri),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_dcd
@@ -1583,7 +1583,7 @@ module uart_csr #(
         .i_value            (i_msr_dcd),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1647,7 +1647,7 @@ module uart_csr #(
         .i_value            ({8{1'b0}}),
         .i_mask             ({8{1'b1}}),
         .o_value            (o_scratch),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1715,7 +1715,7 @@ module uart_csr #(
         .i_value            ({8{1'b0}}),
         .i_mask             ({8{1'b1}}),
         .o_value            (o_dll),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1783,7 +1783,7 @@ module uart_csr #(
         .i_value            ({8{1'b0}}),
         .i_mask             ({8{1'b1}}),
         .o_value            (o_dlm),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate

@@ -205,7 +205,7 @@ begin
           i_value           => i_rbr,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -285,7 +285,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_thr,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -364,7 +364,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_ier_erbfi,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_etbei: block
@@ -395,7 +395,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_ier_etbei,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_elsi: block
@@ -426,7 +426,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_ier_elsi,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_edssi: block
@@ -457,7 +457,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_ier_edssi,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -532,7 +532,7 @@ begin
           i_value           => i_iir_intpend,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_intid2: block
@@ -563,7 +563,7 @@ begin
           i_value           => i_iir_intid2,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -639,7 +639,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_fcr_fifoen,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_rcvr_fifo_reset: block
@@ -713,7 +713,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_fcr_dma_mode_select,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_rcvr_fifo_trigger_level: block
@@ -745,7 +745,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_fcr_rcvr_fifo_trigger_level,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -820,7 +820,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_wls,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_stb: block
@@ -851,7 +851,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_stb,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_pen: block
@@ -882,7 +882,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_pen,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_eps: block
@@ -913,7 +913,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_eps,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_stick_parity: block
@@ -944,7 +944,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_stick_parity,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_set_break: block
@@ -975,7 +975,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_set_break,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_dlab: block
@@ -1006,7 +1006,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_lcr_dlab,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1081,7 +1081,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_mrc_dtr,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_rts: block
@@ -1112,7 +1112,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_mrc_rts,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_out1: block
@@ -1143,7 +1143,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_mrc_out1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_out2: block
@@ -1174,7 +1174,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_mrc_out2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_loop_back: block
@@ -1205,7 +1205,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_mrc_loop_back,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1280,7 +1280,7 @@ begin
           i_value           => i_lsr_dr,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_oe: block
@@ -1311,7 +1311,7 @@ begin
           i_value           => i_lsr_oe,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_pe: block
@@ -1342,7 +1342,7 @@ begin
           i_value           => i_lsr_pe,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_fe: block
@@ -1373,7 +1373,7 @@ begin
           i_value           => i_lsr_fe,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bi: block
@@ -1404,7 +1404,7 @@ begin
           i_value           => i_lsr_bi,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_thre: block
@@ -1435,7 +1435,7 @@ begin
           i_value           => i_lsr_thre,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_temt: block
@@ -1466,7 +1466,7 @@ begin
           i_value           => i_lsr_temt,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_error_in_rcvr_fifo: block
@@ -1497,7 +1497,7 @@ begin
           i_value           => i_lsr_error_in_rcvr_fifo,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1572,7 +1572,7 @@ begin
           i_value           => i_msr_dcts,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_ddsr: block
@@ -1603,7 +1603,7 @@ begin
           i_value           => i_msr_ddsr,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_teri: block
@@ -1634,7 +1634,7 @@ begin
           i_value           => i_msr_teri,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_ddcd: block
@@ -1665,7 +1665,7 @@ begin
           i_value           => i_msr_ddcd,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_cts: block
@@ -1696,7 +1696,7 @@ begin
           i_value           => i_msr_cts,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_dsr: block
@@ -1727,7 +1727,7 @@ begin
           i_value           => i_msr_dsr,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_ri: block
@@ -1758,7 +1758,7 @@ begin
           i_value           => i_msr_ri,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_dcd: block
@@ -1789,7 +1789,7 @@ begin
           i_value           => i_msr_dcd,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1864,7 +1864,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_scratch,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1943,7 +1943,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_dll,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -2022,7 +2022,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_dlm,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;

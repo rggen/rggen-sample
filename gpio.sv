@@ -98,7 +98,7 @@ module gpio
         .i_value            ('0),
         .i_mask             ('1),
         .o_value            (o_direction_dir),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -142,7 +142,7 @@ module gpio
         .i_value            ('0),
         .i_mask             ('1),
         .o_value            (o_data_out_value),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -185,7 +185,7 @@ module gpio
         .i_value            (i_data_in_value),
         .i_mask             ('1),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate

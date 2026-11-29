@@ -149,7 +149,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_direction_dir,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -224,7 +224,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_data_out_value,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -299,7 +299,7 @@ begin
           i_value           => i_data_in_value,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
