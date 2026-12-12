@@ -201,6 +201,7 @@ reference       = 'register_1'
 [[register_blocks.registers]]
 name            = 'register_6'
 offset_address  = 0x14
+interrupt       = { irq = ['bit_field_3', 'bit_field_4'] }
 [[register_blocks.registers.bit_fields]]
 name            = 'bit_field_0'
 bit_assignment  = { lsb = 0, width = 4 }

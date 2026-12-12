@@ -76,6 +76,7 @@ register_block {
   register {
     name 'register_6'
     offset_address 0x14
+    interrupt irq: ['bit_field_3', 'bit_field_4']
     bit_field { name 'bit_field_0'; bit_assignment lsb:  0, width: 4; type :w0c; initial_value 0 }
     bit_field { name 'bit_field_1'; bit_assignment lsb:  4, width: 4; type :w0c; initial_value 0; reference 'register_0.bit_field_0' }
     bit_field { name 'bit_field_2'; bit_assignment lsb:  8, width: 4; type :ro ;                  reference 'register_6.bit_field_1' }

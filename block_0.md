@@ -127,6 +127,8 @@
     * 0x14
 * type
     * default
+* interrupt
+    * irq: bit_field_3 bit_field_4
 
 |name|bit_assignments|type|initial_value|reference|labels|comment|
 |:--|:--|:--|:--|:--|:--|:--|
